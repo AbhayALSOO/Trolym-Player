@@ -20,4 +20,4 @@ Grab the latest Android `.apk` build from the **[Releases](https://github.com/Ab
 2. Tap **+ ADD SONGS** to load local music files from your device.
 3. Optionally tap **ADD ART** to set custom cover art and toggle **B&W** mode.
 4. Press play and listen offline.. 
-![image alt](https://github.com/AbhayALSOO/Supreme-Music/blob/main/SupremeMusicAd.png)
+![image alt](https://github.com/AbhayALSOO/Trolym-Player/blob/main/TROLYM-PLAYER.png)
