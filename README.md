@@ -1,5 +1,5 @@
 ![image alt](https://github.com/AbhayALSOO/Supreme-Music/blob/main/SupremeMusicLOGO.png)
-# Supreme Music
+# Trolym-Player 
 
 A minimalist, black-and-white **offline music player** built for pure audio ownership. Load your own local audio tracks and custom cover art in a distraction-free monochrome interface—with zero internet required.
 
